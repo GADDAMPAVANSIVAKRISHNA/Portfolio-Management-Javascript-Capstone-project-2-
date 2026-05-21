@@ -1,0 +1,140 @@
+:root {
+    --dashboard-bg: #f4f6f9;
+    --card-border: #e3e8ef;
+    --text-strong: #172033;
+    --muted: #697386;
+    --positive: #198754;
+    --negative: #dc3545;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--dashboard-bg);
+    color: var(--text-strong);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.dashboard-shell {
+    min-height: calc(100vh - 56px);
+}
+
+.dashboard-card {
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(23, 32, 51, 0.06);
+}
+
+.card-header {
+    border-bottom-color: var(--card-border);
+}
+
+.card-label {
+    margin-bottom: 0.35rem;
+    color: var(--muted);
+    font-size: 0.88rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: uppercase;
+}
+
+.balance-card {
+    background: linear-gradient(135deg, #ffffff 0%, #eef7f4 100%);
+}
+
+.balance-value {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    letter-spacing: 0;
+}
+
+.table th {
+    color: #465163;
+    font-size: 0.78rem;
+    letter-spacing: 0;
+    text-transform: uppercase;
+}
+
+.price-up {
+    color: var(--positive);
+    font-weight: 700;
+}
+
+.price-down {
+    color: var(--negative);
+    font-weight: 700;
+}
+
+.trade-actions {
+    min-width: 132px;
+}
+
+.recommendation-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.detail-tile {
+    padding: 1rem;
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    background: #fafbfc;
+}
+
+.detail-tile span {
+    display: block;
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.detail-tile strong {
+    display: block;
+    margin-top: 0.3rem;
+    font-size: 1.05rem;
+}
+
+.empty-state {
+    display: flex;
+    min-height: 180px;
+    align-items: center;
+    justify-content: center;
+    border: 1px dashed #c8d1dc;
+    border-radius: 8px;
+    color: var(--muted);
+    text-align: center;
+}
+
+.btn {
+    border-radius: 6px;
+    font-weight: 600;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(23, 32, 51, 0.12);
+}
+
+@media (max-width: 576px) {
+    .container-fluid {
+        padding-right: 1rem !important;
+        padding-left: 1rem !important;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trade-actions {
+        min-width: 116px;
+    }
+}
